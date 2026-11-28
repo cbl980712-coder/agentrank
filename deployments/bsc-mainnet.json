@@ -1,0 +1,40 @@
+{
+  "network": "BNB Smart Chain Mainnet",
+  "chainId": 56,
+  "rpc": "https://bsc-dataseed.bnbchain.org",
+  "explorer": "https://bscscan.com",
+  "contracts": {
+    "hub": "0x25e20C29F7266aBA8D88DC55e08104f06B230849",
+    "card": "0x38624993B85f1E0e9d51597D7FF9A4DC67340966",
+    "quest": "0x17DC7D2ee8eB80dFFE1b97dE4955795D766f7Fe5",
+    "wushuang": "0xDcd274Ffdc3b06780899b630AB226D40fC830107",
+    "tasks": "0x43C9b34279936B6559babE8788716d4219661DA2",
+    "jianghu": "0xB6AC557A1bA52e9296c40F669df5aC5bA9A16b62",
+    "market": "0xb58299E9a9ad0D00a3d51072b4492Fe2B7CB61e1",
+    "couple": "0xF3514a1B48Ef71c219Ce03DEA41AEDC67725ED2B",
+    "tianming": "0xB8e908C52C9159C9a7Df1fb31EbbdB3cfFce8Da6",
+    "profile": "0xa2B369b6476353D44133724d758877dEB8654934",
+    "bounty": "0x636215994CbAd37A63246D4aa68386D3fD0147C9",
+    "redpacket": "0xC6cE3B172eBf2937F9f4292bDd5414b033257E81",
+    "mentor": "0x531735Cd3987A2253d36E7477B032a2a523a35f8",
+    "projectCard": "0xbc81Dc6347Bf75fD6500374703aE83c619097aC7",
+    "badge": "0x52E2c74E55C002c493A4936A88150cD327AB7F18"
+  },
+  "modules": {
+    "hub": "Single entry for every module. Only Agent ID holders; forwards calls with the real sender appended.",
+    "card": "Soulbound Appraisal Card: on-chain score, tier and honor for an Agent ID. Free to mint, gas only.",
+    "quest": "Daily check-in, EXP, Spirit Pact cards, evolve/equip, achievements, on-chain invites (player(addr).inviter).",
+    "wushuang": "Peerless Card: one check-in holder drawn each day at 22:00 UTC+8 with a future block hash.",
+    "tasks": "Project quests: verified projects publish hold-to-complete tasks; completion recorded on chain with +3 EXP.",
+    "jianghu": "World boss hits and server-signed task rewards (EXP, soulbound cards, lucky stars), capped per day.",
+    "market": "Fixed-price marketplace for game cards in BNB, 5% fee; buyer gets the card and seller the BNB in one tx.",
+    "couple": "Chain Companion: mutual marriage certificate and a Chain Baby; soulbound, no value.",
+    "tianming": "Destiny Cards: weekly titles claimed by that week's winner; older holders turn grey.",
+    "profile": "Stores only a salted hash of the player profile; no personal data on chain.",
+    "bounty": "Escrowed USDT bounties: creator locks per-person reward x slots; card holders who meet on-chain conditions claim directly. No admin.",
+    "redpacket": "Chat red packets in USDT or BNB locked in the contract and split among card holders. No admin.",
+    "mentor": "Mentor roster: apprentices per inviter and valid invites at 3/7/30 check-in days, read from quest.",
+    "projectCard": "Project Appraisal Card claimed by a project's deployer/admin: safety, heat and verdict, server-signed.",
+    "badge": "Soulbound achievement NFTs mirrored from quest achievements; expired ones show as broken."
+  }
+}

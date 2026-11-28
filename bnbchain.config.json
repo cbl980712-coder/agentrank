@@ -1,0 +1,10 @@
+{
+  "project": "AgentRank",
+  "description": "On-chain appraisal protocol for BNB Chain Agent ID (ERC-8004). All contracts are deployed on BNB Smart Chain mainnet.",
+  "networks": {
+    "bsc": { "chainId": 56, "rpc": "https://bsc-dataseed.bnbchain.org", "explorer": "https://bscscan.com" }
+  },
+  "defaultNetwork": "bsc",
+  "deployments": "deployments/bsc-mainnet.json",
+  "website": "https://agentrank.sanyue.ai"
+}

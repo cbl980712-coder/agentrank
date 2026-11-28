@@ -24,6 +24,11 @@ Listing a project is not a recommendation. Scores are not asset values or invest
 
 All module addresses (quest, tasks, jianghu, market, couple, bounty, red packet …): [contracts.json](https://agentrank.sanyue.ai/contracts.json). The live list is always `AgentRankHub.modules()`.
 
+
+## Deployment
+
+Deployed on **BNB Smart Chain mainnet (chainId 56)**. Network config: [`bnbchain.config.json`](bnbchain.config.json). All 15 module addresses: [`deployments/bsc-mainnet.json`](deployments/bsc-mainnet.json), verified on BscScan and Sourcify.
+
 ## How it works
 
 1. The scoring server computes four parts (claim order 2.0, name length 2.0, name pattern 2.0, activity 3.0) with the published code `scoring-v1.mjs` and signs them with EIP-712, bound to holder, token, choices, `rulesHash`, deadline, chain and contract.
