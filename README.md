@@ -27,7 +27,7 @@ All module addresses (quest, tasks, jianghu, market, couple, bounty, red packet 
 
 ## Deployment
 
-Deployed on **BNB Smart Chain mainnet (chainId 56)**. Network config: [`bnbchain.config.json`](bnbchain.config.json). All 15 module addresses: [`deployments/bsc-mainnet.json`](deployments/bsc-mainnet.json), verified on BscScan and Sourcify.
+Deployed on **BNB Smart Chain mainnet (chainId 56)**. Network config: [`bnbchain.config.json`](bnbchain.config.json). All 15 module addresses: [`deployments/bsc-mainnet.json`](deployments/bsc-mainnet.json), source verified on Sourcify.
 
 ## How it works
 
