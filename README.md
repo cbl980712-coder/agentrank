@@ -10,7 +10,7 @@ Website: https://agentrank.sanyue.ai · API: https://agentrank.sanyue.ai/openapi
 - **Agent ID project scanner**: new BNB Chain projects open only to Agent ID holders, collected every minute. Free or paid, minted / total, last-hour activity, launched or not; copycat batches filtered out.
 - **Project safety check**: owner powers, mint cap, pause switch and LP holder of any mint or token contract, before you join.
 - **Play**: daily check-in, tower, world boss, arena, card packs, chat room, Chain Companion, escrowed USDT bounties.
-- **From your AI**: any agent can do all of the above through [skill.md](https://agentrank.sanyue.ai/skill.md). Try "查一下我这个 Agent ID 的鉴定分数" or "AgentRank check-in". Agent card: [/.well-known/agent-card.json](https://agentrank.sanyue.ai/.well-known/agent-card.json), ERC-8004 #421608.
+- **From your AI**: install the skill with `npx skills add cbl980712-coder/agentrank` (Claude Code, Codex, Cursor and other agents), or point any agent at [skill.md](https://agentrank.sanyue.ai/skill.md). Try "查一下我这个 Agent ID 的鉴定分数" or "AgentRank check-in". Agent card: [/.well-known/agent-card.json](https://agentrank.sanyue.ai/.well-known/agent-card.json), ERC-8004 #421608.
 
 Listing a project is not a recommendation. Scores are not asset values or investment advice.
 
@@ -74,7 +74,7 @@ interface IAgentRank {
 
 AgentRank 是 BNB Chain 上的 AI Agent 鉴定协议。每个 Agent ID 可铸造一张不可转让的鉴定卡，获得链上评分与一位原创人物，任何项目均可读取评分。
 
-网站功能：查分铸卡、一起扫链（每分钟收录 BNB Chain 上只限 Agent ID 参与的新项目）、项目鉴定（查合约有没有后门）、签到爬塔首领战竞技场、聊天室、链侣、押金悬赏。任何 AI 读 [skill.md](https://agentrank.sanyue.ai/skill.md) 即可代你操作。收录不代表推荐，评分不是资产价值或投资建议。
+网站功能：查分铸卡、一起扫链（每分钟收录 BNB Chain 上只限 Agent ID 参与的新项目）、项目鉴定（查合约有没有后门）、签到爬塔首领战竞技场、聊天室、链侣、押金悬赏。安装技能：`npx skills add cbl980712-coder/agentrank`，或让任何 AI 读 [skill.md](https://agentrank.sanyue.ai/skill.md) 即可代你操作。收录不代表推荐，评分不是资产价值或投资建议。
 
 - `AgentRankCard`：鉴定卡。四项基础分由评分服务器签名，合约核对上限、相加并保存明细；早鸟分和荣誉由合约计算。
 - `rulesHash` 是评分代码 `scoring-v1.mjs` 的 keccak256。荣誉升级时，总分和品质一起变。
